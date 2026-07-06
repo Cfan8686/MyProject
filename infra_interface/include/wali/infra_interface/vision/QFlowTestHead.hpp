@@ -1,0 +1,8 @@
+﻿#include "halconcpp/HalconCpp.h"
+
+#define QIMAGESOURCE_SETIMAGE_FUNCTION SetImage(const HalconCpp::HImage& image)
+
+#define QIMAGESOURCE_SETIMAGE_VIRTUAL virtual void QIMAGESOURCE_SETIMAGE_FUNCTION = 0
+#define QIMAGESOURCE_SETIMAGE virtual void QIMAGESOURCE_SETIMAGE_FUNCTION override
+
+#define QIMAGESOURCE_SETIMAGE_DEFINE  void QF::QImageSourceModule::QIMAGESOURCE_SETIMAGE_FUNCTION
